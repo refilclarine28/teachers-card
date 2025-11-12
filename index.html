@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teachers' Day Message Card</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="confetti"></canvas>
+
+  <div class="card" id="card">
+    <div class="profile">
+      <img id="pic.jpg" src="OIP.webp" alt="Teacher Profile" />
+      <span class="upload-icon" onclick="document.getElementById('uploadInput').click()">📷 Edit</span>
+      <input type="file" id="uploadInput" accept="image/*" style="display:none" />
+      <h3 contenteditable="true">Randy Bello</h3>
+    </div>
+
+    <h1> Happy Teachers’ Day </h1>
+    <p class="message" id="messageText" contenteditable="true">
+      To our amazing teacher — your wisdom, patience, and kindness have inspired us beyond the classroom.
+      Thank you for guiding us to grow, learn, and dream big!
+    </p>
+
+    <p class="signature" contenteditable="true">— With Love, Your Student 💖</p>
+
+    <button id="celebrateBtn">Celebrate 🎉</button>
+  </div>
+
+  <!-- 🎵 Background Music -->
+  <audio id="bgMusic" src="https://cdn.pixabay.com/audio/2023/03/20/audio_3f3ad9d556.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
